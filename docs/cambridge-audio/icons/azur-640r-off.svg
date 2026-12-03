@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+  <defs>
+    <linearGradient id="topGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8E959E"/>
+      <stop offset="100%" stop-color="#AEB5BE"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4D9E0"/>
+      <stop offset="100%" stop-color="#AFB6BF"/>
+    </linearGradient>
+    <linearGradient id="lcdOffGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#24282E"/>
+      <stop offset="100%" stop-color="#14171B"/>
+    </linearGradient>
+    <linearGradient id="knobRing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCE1E6"/>
+      <stop offset="100%" stop-color="#929AA4"/>
+    </linearGradient>
+    <linearGradient id="knobFace" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#C0C6CE"/>
+      <stop offset="100%" stop-color="#9EA5AE"/>
+    </linearGradient>
+    <linearGradient id="pwrOff" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D66A6E"/>
+      <stop offset="100%" stop-color="#A84248"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C4CAD2"/>
+      <stop offset="100%" stop-color="#949BA4"/>
+    </linearGradient>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7A828C"/>
+      <stop offset="100%" stop-color="#464C54"/>
+    </linearGradient>
+  </defs>
+  <path d="M66,280 h72 v11 a6,6 0 0 1 -6,6 h-60 a6,6 0 0 1 -6,-6 z" fill="url(#footGrad)" stroke="#343940" stroke-width="1.4"/>
+  <path d="M502,280 h72 v11 a6,6 0 0 1 -6,6 h-60 a6,6 0 0 1 -6,-6 z" fill="url(#footGrad)" stroke="#343940" stroke-width="1.4"/>
+  <polygon points="102,22 538,22 615,86 25,86" fill="url(#topGrad)" stroke="#565E68" stroke-width="1.8"/>
+  <g fill="#343940">
+    <polygon points="164.0,28.2 258.5,28.2 256.8,33.0 160.1,33.0"/><polygon points="273.8,28.2 366.2,28.2 367.9,33.0 272.1,33.0"/><polygon points="381.5,28.2 476.0,28.2 479.9,33.0 383.2,33.0"/>
+    <polygon points="156.9,36.8 255.7,36.8 254.0,41.6 153.0,41.6"/><polygon points="271.5,36.8 368.5,36.8 370.2,41.6 269.8,41.6"/><polygon points="384.3,36.8 483.1,36.8 487.0,41.6 386.0,41.6"/>
+    <polygon points="149.8,45.3 252.8,45.3 251.1,50.1 145.9,50.1"/><polygon points="269.3,45.3 370.7,45.3 372.4,50.1 267.6,50.1"/><polygon points="387.2,45.3 490.2,45.3 494.1,50.1 388.9,50.1"/>
+    <polygon points="142.7,53.9 249.9,53.9 248.2,58.7 138.8,58.7"/><polygon points="267.0,53.9 373.0,53.9 374.7,58.7 265.3,58.7"/><polygon points="390.1,53.9 497.3,53.9 501.2,58.7 391.8,58.7"/>
+    <polygon points="135.6,62.4 247.0,62.4 245.3,67.3 131.7,67.3"/><polygon points="264.8,62.4 375.2,62.4 376.9,67.3 263.1,67.3"/><polygon points="393.0,62.4 504.4,62.4 508.3,67.3 394.7,67.3"/>
+    <polygon points="128.5,71.0 244.1,71.0 242.4,75.8 124.6,75.8"/><polygon points="262.5,71.0 377.5,71.0 379.2,75.8 260.8,75.8"/><polygon points="395.9,71.0 511.5,71.0 515.4,75.8 397.6,75.8"/>
+  </g>
+  <rect x="22" y="84" width="596" height="198" rx="8" fill="url(#faceGrad)" stroke="#565E68" stroke-width="2"/>
+  <line x1="28" y1="86" x2="612" y2="86" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.6"/>
+  <circle cx="45" cy="106" r="7" fill="#424B58"/>
+  <circle cx="45.1" cy="108.1" r="2.6" fill="#D4D9E0"/>
+  <text x="56" y="110" font-family="Segoe UI, Arial, sans-serif" font-style="italic" font-size="13.5" fill="#424B58">Cambridge Audio</text>
+  <text x="600" y="110" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#446C94">azur 640R</text>
+  <rect x="208" y="132" width="224" height="54" rx="6.5" fill="none" stroke="#969DA5" stroke-width="2.2"/>
+  <rect x="210" y="134" width="220" height="50" rx="5" fill="url(#lcdOffGrad)" stroke="#444A52" stroke-width="1.3"/>
+  <polygon points="225,134 275,134 245,184 210,184" fill="#FFFFFF" fill-opacity="0.055"/>
+  <circle cx="538" cy="172" r="40" fill="#6E757E"/>
+  <circle cx="538" cy="172" r="35" fill="url(#knobRing)"/>
+  <circle cx="538" cy="172" r="31" fill="url(#knobFace)" stroke="#68707A" stroke-width="1.3"/>
+  <polygon points="538,143 535.4,152 540.6,152" fill="#E6EBEF"/>
+  <circle cx="568" cy="223" r="4.5" fill="url(#btnGrad)" stroke="#666D76" stroke-width="1.4"/>
+  <circle cx="68" cy="247" r="10.5" fill="url(#pwrOff)" stroke="#742E32" stroke-width="1.6"/>
+  <circle cx="68" cy="225" r="3.2" fill="#D4262A"/>
+  <circle cx="107" cy="247" r="7.5" fill="#181C22"/>
+  <circle cx="107" cy="247" r="5.5" fill="none" stroke="#9EA5AE" stroke-width="1.5"/>
+  <g fill="url(#btnGrad)" stroke="#666D76" stroke-width="1.4">
+    <circle cx="164" cy="211" r="5.6"/>
+    <circle cx="222" cy="211" r="5.6"/><circle cx="250" cy="211" r="5.6"/><circle cx="278" cy="211" r="5.6"/><circle cx="306" cy="211" r="5.6"/>
+    <circle cx="334" cy="211" r="5.6"/><circle cx="362" cy="211" r="5.6"/><circle cx="390" cy="211" r="5.6"/><circle cx="418" cy="211" r="5.6"/>
+    <circle cx="466" cy="211" r="5.6"/>
+    <circle cx="133" cy="247" r="4.4"/><circle cx="154" cy="247" r="4.4"/><circle cx="175" cy="247" r="4.4"/>
+    <circle cx="260" cy="247" r="4.4"/><circle cx="290" cy="247" r="4.4"/><circle cx="320" cy="247" r="4.4"/><circle cx="350" cy="247" r="4.4"/><circle cx="380" cy="247" r="4.4"/>
+    <circle cx="456" cy="247" r="4.4"/>
+  </g>
+  <rect x="477" y="238" width="88" height="18" rx="9" fill="#8A919A" stroke="#646B74" stroke-width="1.2"/>
+</svg>
